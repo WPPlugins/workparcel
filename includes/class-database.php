@@ -131,6 +131,7 @@ class Database {
 			$wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}workparcel_customers" );
 			delete_option( 'workparcel_settings' );
 			delete_option( 'workparcel_db_version' );
+			delete_option( 'workparcel_review' );
 			Capabilities::remove();
 		}
 	}

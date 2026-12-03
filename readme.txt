@@ -1,14 +1,14 @@
-=== Workparcel ===
+=== Workparcel - Shipment & Parcel Tracking ===
 Contributors: favouradjenuvurhe
 Tags: shipment tracking, parcel tracking, woocommerce, courier management, delivery management
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Manage shipments and track parcels directly from WordPress. Give customers a branded tracking page, connect shipments to WooCommerce orders, and manage deliveries from one dashboard.
+Courier management and shipment tracking for WordPress. Branded parcel tracking page, WooCommerce order sync, barcode scanning, delivery management.
 
 == Description ==
 
@@ -132,6 +132,12 @@ Yes. Workparcel uses the `workparcel` text domain and its user-facing strings ar
 
 == Changelog ==
 
+= 1.1.3 =
+* Updated: tested up to WordPress 7.2.
+* Added: an optional, dismissible review request on Workparcel admin screens (snoozes for 14 days, or hide it permanently).
+* Improved: plugin directory title and short description for clearer shipment tracking, parcel tracking, and courier management keywords.
+* No database schema changes are included in this release.
+
 = 1.1.2 =
 * Improved: rewrote the plugin directory listing, feature descriptions, installation guidance, and FAQs to make Workparcel's shipment management, parcel tracking, WooCommerce, scanning, and API capabilities clearer.
 * Updated: plugin version metadata to 1.1.2. No database schema changes are included in this release.
@@ -224,6 +230,9 @@ Yes. Workparcel uses the `workparcel` text domain and its user-facing strings ar
 * Initial MVP release.
 
 == Upgrade Notice ==
+
+= 1.1.3 =
+WordPress 7.2 compatibility update. Adds an optional, dismissible review request. No database migration or additional setup is required.
 
 = 1.1.2 =
 Listing and documentation refresh with updated version metadata. No database migration or additional setup is required.
